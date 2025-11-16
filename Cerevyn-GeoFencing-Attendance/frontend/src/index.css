@@ -1,0 +1,16 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  background-color: #f6f7fb; /* light gray like Myntra */
+  font-family: "Roboto", sans-serif;
+}
+
+.leaflet-container {
+  height: 100%;
+  width: 100%;
+}
+
+.MuiPaper-root:hover {
+  transform: translateY(-3px);
+  transition: all 0.3s ease;
+}
